@@ -3,30 +3,60 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>To Do App</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
+
+    <link rel="stylesheet" href="./style/style.css" />
   </head>
   <body>
-    <button class="btn btn-primary" onclick="showProducts()">
-      Show products
-    </button>
+    <div class="container d-flex flex-column">
+      <form class="input-area d-flex flex-column gap-2">
+        <h3>Add new task</h3>
+        <label for="taskName">Task Name</label>
+        <input type="text" id="name-input" />
+        <label for="taskDescription">Task Description</label>
+        <input type="text" id="desc-input" />
+        <button type="submit" id="task-btn">Add Task</button>
+      </form>
 
-    <button class="btn btn-secondary" onclick="addProduct()">
-      Add product
-    </button>
+      <div class="d-flex justify-content-center align-items-center gap-3 my-5">
+        <button class="btn btn-primary" id="All">All Tasks</button>
+        <button class="btn btn-success" id="Completed">Completed Tasks</button>
+        <button class="btn btn-warning" id="Waiting">Waiting Tasks</button>
+        <button class="btn btn-danger" id="deleting">Delete Tasks</button>
+      </div>
 
-    <button class="btn btn-success" onclick="editProduct()">
-      Edit product
-    </button>
+      <table class="table">
+        <thead>
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Task Name</th>
+            <th scope="col">Task Description</th>
+            <th scope="col">Task Status</th>
+            <th scope="col">Handel</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
 
-    <button class="btn btn-danger" onclick="deleteProduct()">
-      Delete product
-    </button>
     <script src="./js/script.js"></script>
   </body>
 </html>
